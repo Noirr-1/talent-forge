@@ -8,8 +8,9 @@
   </title>
   <link href="../../css/style.css" rel="stylesheet"/>
   <link href="../../css/auth.css" rel="stylesheet"/>
- </head>
- <body>
+ <link rel="stylesheet" href="../../css/logout.css">
+</head>
+ <body data-required-role="client">
   <main class="page">
    <div class="container narrow">
     <form class="auth-shell card fade-in" id="clientForm">
@@ -64,6 +65,8 @@
   </script>
   <script src="../../js/pages/client-signup.js">
   </script>
- </body>
+ <script src="../../js/auth-guard.js"></script>
+<script src="../../js/logout.js"></script>
+</body>
 </html>
 

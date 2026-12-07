@@ -1,0 +1,37 @@
+ .vscode/settings.json               |   3 [32m+[m
+ backend/.env.example                |  10 [32m+[m
+ backend/app/api/routes/auth.py      | 144 [32m+++++++++++++[m
+ backend/app/core/dependencies.py    |  87 [32m++++++++[m
+ backend/app/core/security.py        |  99 [32m+++++++++[m
+ backend/app/database/__init__.py    |   0
+ backend/app/database/connection.py  |  57 [32m++++++[m
+ backend/app/main.py                 |   2 [32m+[m
+ backend/app/models/__init__.py      |  19 [32m++[m
+ backend/app/models/career_goal.py   |  80 [32m++++++++[m
+ backend/app/models/education.py     | 110 [32m++++++++++[m
+ backend/app/models/interest.py      | 102 [32m++++++++++[m
+ backend/app/models/profile.py       | 180 [32m+++++++++++++++++[m
+ backend/app/models/skill.py         | 119 [32m+++++++++++[m
+ backend/app/models/user.py          |  71 [32m+++++++[m
+ backend/app/schemas/auth.py         |  73 [32m+++++++[m
+ backend/app/schemas/freelancer.py   | 177 [32m++++++++++++++++[m
+ backend/test_database.py            | 104 [32m++++++++++[m
+ css/logout.css                      |  41 [32m++++[m
+ database/seed.sql                   | 289 [32m++++++++++++++++++++++++++[m
+ database/test_queries.sql           | 393 [32m++++++++++++++++++++++++++++++++++++[m
+ js/auth-guard.js                    |  46 [32m+++++[m
+ js/logout.js                        |  23 [32m+++[m
+ js/pages/signin.js                  |  54 [32m++++[m[31m-[m
+ js/pages/signup.js                  |  72 [32m+++++[m[31m--[m
+ js/utils.js                         | 248 [32m+++++++++++++++++[m[31m------[m
+ pages/client/signup.html            |   9 [32m+[m[31m-[m
+ pages/freelancer/ai-profile.html    |  10 [32m+[m[31m-[m
+ pages/freelancer/education.html     |   7 [32m+[m[31m-[m
+ pages/freelancer/goals.html         |   7 [32m+[m[31m-[m
+ pages/freelancer/personal-info.html |   7 [32m+[m[31m-[m
+ pages/freelancer/review.html        |   7 [32m+[m[31m-[m
+ pages/freelancer/skills.html        |   7 [32m+[m[31m-[m
+ pages/freelancer/welcome.html       |   7 [32m+[m[31m-[m
+ pages/signup.html                   |   6 [32m+[m[31m-[m
+ requirements.txt                    |   6 [32m+[m
+ 36 files changed, 2575 insertions(+), 101 deletions(-)

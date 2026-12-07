@@ -1,0 +1,41 @@
+.tf-logout-button {
+  position: fixed;
+  top: 24px;
+  right: 24px;
+  z-index: 1000;
+
+  padding: 10px 20px;
+
+  background: #F7F4ED;
+  color: #172342;
+
+  border: 1px solid #D9D1C2;
+  border-radius: 8px;
+
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.tf-logout-button:hover {
+  background: #172342;
+  color: #FFFFFF;
+  border-color: #172342;
+}
+
+.tf-logout-button:focus-visible {
+  outline: 2px solid #2C826D;
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .tf-logout-button {
+    top: 12px;
+    right: 12px;
+    padding: 8px 14px;
+    font-size: 12px;
+  }
+}

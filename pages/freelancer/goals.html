@@ -8,8 +8,9 @@
   </title>
   <link href="../../css/style.css" rel="stylesheet"/>
   <link href="../../css/wizard.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="../../css/logout.css">
  </head>
- <body>
+ <body data-required-role="freelancer">
   <main class="page" data-step="5">
    <div class="container narrow">
     <div class="step-shell fade-in">
@@ -93,6 +94,8 @@
   <script>
    document.querySelector('[data-store-form]').addEventListener('submit',e=>{e.preventDefault();location.href='review.html'});
   </script>
- </body>
+ <script src="../../js/auth-guard.js"></script>
+<script src="../../js/logout.js"></script>
+</body>
 </html>
 

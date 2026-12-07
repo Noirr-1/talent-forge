@@ -8,8 +8,9 @@
   </title>
   <link href="../css/style.css" rel="stylesheet"/>
   <link href="../css/auth.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="../../css/logout.css">
  </head>
- <body>
+ <body data-required-role="client">
   <nav class="navbar">
    <div class="container nav-inner">
     <a class="brand" href="../index.html">
@@ -75,7 +76,8 @@
     </div>
    </div>
   </main>
-  <script src="../js/utils.js">
+  <script src="../js/utils.js">   
+<script src="../../js/auth-guard.js"></script>
   </script>
   <script src="../js/pages/signup.js">
   </script>

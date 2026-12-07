@@ -3,3 +3,9 @@ uvicorn[standard]
 openai
 pydantic
 python-dotenv
+sqlalchemy
+psycopg[binary]
+alembic
+pwdlib[argon2]
+PyJWT
+email-validator 
